@@ -18,7 +18,7 @@ Choose a text watermark, a PNG/JPEG image watermark, or a combined text-and-imag
 
 ## 3. Position and preview
 
-Set placement, rotation, opacity, scale, tiling, page ranges, and whether the mark appears above or below existing content. Use Original, Watermarked, and Split preview to check the result before processing the whole batch.
+Set placement, rotation, opacity, edge margin, text color, scale, tiling, page ranges, and whether the mark appears above or below existing content. The Original, Watermarked, and Split preview updates live as you adjust settings, so you can check the result before processing the whole batch.
 
 ![Control placement and opacity before applying the watermark]({{ '/assets/images/screenshot-placement-opacity.png' | relative_url }})
 

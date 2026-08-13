@@ -8,7 +8,7 @@ nav_order: 5
 
 **Last updated: August 2026**
 
-Batch Watermark PDFs is developed by [3thousand30](https://3thousand30.com).
+Batch Watermark PDF is developed by [3thousand30](https://3thousand30.com).
 
 ---
 
@@ -26,7 +26,7 @@ Batch Watermark PDFs is developed by [3thousand30](https://3thousand30.com).
 
 ## What happens on your device
 
-Batch Watermark PDFs processes selected PDF files and selected PNG/JPEG watermark image files locally on your Windows device. Preview rendering, watermark placement, batch progress, output validation, and cancellation cleanup happen on the PC running the app.
+Batch Watermark PDF processes selected PDF files and selected PNG/JPEG watermark image files locally on your Windows device. Preview rendering, watermark placement, batch progress, output validation, and cancellation cleanup happen on the PC running the app.
 
 Your PDF contents and watermark images are not uploaded to 3thousand30 servers for watermarking.
 
