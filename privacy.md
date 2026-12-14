@@ -62,4 +62,4 @@ Documentation, support, Microsoft Store, and website links open in your browser.
 
 ## Contact
 
-Questions? Email [support@3thousand30.com](mailto:support@3thousand30.com).
+Questions? Email [hello@3thousand30.com](mailto:hello@3thousand30.com).

@@ -6,7 +6,7 @@ nav_order: 6
 
 # Support
 
-Email [support@3thousand30.com](mailto:support@3thousand30.com).
+Email [hello@3thousand30.com](mailto:hello@3thousand30.com).
 
 Include:
 
